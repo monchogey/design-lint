@@ -1,0 +1,82 @@
+{
+  "name": "demo",
+  "base": "http://localhost:4321",
+  "pages": [
+    "/"
+  ],
+  "viewports": [
+    1440,
+    390
+  ],
+  "init_script": "",
+  "prepare": "",
+  "skip": [],
+  "typography": {
+    "families": [
+      "Georgia"
+    ],
+    "min": 10,
+    "tolerance": 0.6,
+    "sizes": {
+      "390": [
+        16,
+        28
+      ],
+      "1440": [
+        18,
+        40
+      ]
+    },
+    "byTag": {}
+  },
+  "colors": {
+    "tolerance": 8,
+    "minAlpha": 0.6,
+    "palette": {
+      "ink": "#1D1D1B"
+    }
+  },
+  "grid": {
+    "selector": "section, header, footer",
+    "edges": {
+      "390": [
+        24
+      ],
+      "1440": [
+        64
+      ]
+    },
+    "tolerance": 1.5,
+    "allowCentered": true,
+    "skip": [],
+    "innerContainers": "container|wrapper|wrap|inner|content|padding"
+  },
+  "rhythm": {
+    "top": {
+      "390": [
+        64
+      ],
+      "1440": [
+        96
+      ]
+    },
+    "tolerance": 2
+  },
+  "header": null,
+  "contrast": {
+    "normal": 4.5,
+    "large": 3.0
+  },
+  "buttons": null,
+  "severity": {
+    "family": "error",
+    "minFont": "error",
+    "fontSize": "warn",
+    "color": "warn",
+    "grid": "error",
+    "rhythm": "warn",
+    "header": "error",
+    "contrast": "error",
+    "button": "warn"
+  }
+}
